@@ -45,3 +45,32 @@
 <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
 </p>
+
+# Hi there, I'm [Your Name] 👋
+
+Welcome to my GitHub profile! I'm a passionate software developer specializing in full-stack web development, automation, and open source projects.
+
+## About Me
+- 💻 Programming Languages: Python, JavaScript, Java, C++
+- 🌱 Currently learning: TypeScript, Docker, Kubernetes
+- 🔭 Working on: Personal portfolio site, automation tools, and a few open source libraries
+- 📫 How to reach me: [email@example.com](mailto:email@example.com)
+
+## Skills
+- Frontend: React, Angular, HTML, CSS
+- Backend: Node.js, Express, Django
+- Databases: PostgreSQL, MongoDB, MySQL
+
+## Projects
+Here are some projects I've worked on:
+- [Project1](https://github.com/yourusername/project1): Description of project 1
+- [Project2](https://github.com/yourusername/project2): Description of project 2
+
+## GitHub Stats
+![YourGitHubStats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
+
+## Connect with me
+- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+
+Thank you for visiting!
